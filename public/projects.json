@@ -2,7 +2,7 @@
   {
     "id": 1,
     "projectName": "Recapfy",
-    "createdDT": "2025 – Present",
+    "createdDT": "2025",
     "description": "Automated trading journal + AI report CTrader, MT4 & MT5",
     "detailedDescription": "Built an automated trading journal SaaS that delivers real-time analytics and AI-generated performance reports. Designed and developed a real-time trade synchronization system integrating cTrader and custom MT4/MT5 bridges. Built an automated trading journal eliminating manual tracking, structuring trading data for analysis, developing AI-powered reports highlighting performance patterns, and implementing multi-account portfolio tracking with consolidated analytics dashboards.",
     "infrastructure": [
@@ -36,7 +36,7 @@
   {
     "id": 2,
     "projectName": "Suuqyo",
-    "createdDT": "Oct 2024 – June 2025",
+    "createdDT": "2024",
     "description": "Suuqyo is an online marketplace that connects buyers with shop owners. It's designed to make it simple and seamless for you to find quality products or sell your own.",
     "detailedDescription": "Built a multi-vendor e-commerce marketplace from scratch. Developed robust backend services, crisp frontend UI components, detailed relational database layouts, and automated deployment pipelines while providing product management systems, secure session authentication, functional seller dashboards, and multi-tier checkout architectures.",
     "infrastructure": [
