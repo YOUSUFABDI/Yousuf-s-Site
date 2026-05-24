@@ -52,7 +52,7 @@ const Header: React.FC = () => {
             }}
             className="text-lightPrimary font-bold text-sm dark:text-darkPrimary"
           >
-            YOUSUF
+            YUSUF
           </Link>
         </div>
 
@@ -125,7 +125,7 @@ const SmallScreensNavbar: React.FC<SmallScreensNavbarPropsDT> = ({
             {
               "text-lightPrimary font-medium dark:text-white":
                 activeSection === link.name,
-            }
+            },
           )}
           key={link.id}
         >
@@ -156,7 +156,7 @@ const LargeScreensNavbar: React.FC = () => {
             {
               "text-lightPrimary font-medium dark:text-white":
                 activeSection === link.name,
-            }
+            },
           )}
           key={link.id}
         >

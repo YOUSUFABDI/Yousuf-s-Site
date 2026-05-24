@@ -1,22 +1,22 @@
-import React from "react";
-import { FiArrowUpRight } from "react-icons/fi";
-import { motion } from "framer-motion";
-import Title from "@/layouts/Title";
-import SubTitle from "@/layouts/SubTitle";
-import { MdOutlineFileDownload, MdOutlineShowChart } from "react-icons/md";
-import Link from "next/link";
-import { AiFillEye, AiFillGithub } from "react-icons/ai";
-import { IntroPropsDT } from "@/lib/types";
-import useSWR from "swr";
-import Fetcher from "@/lib/fetcher";
-import FlipNumber from "@/layouts/FlipNumber";
-import { Avatar, AvatarFallback, AvatarImage } from "../ui/avatar";
+import React from "react"
+import { FiArrowUpRight } from "react-icons/fi"
+import { motion } from "framer-motion"
+import Title from "@/layouts/Title"
+import SubTitle from "@/layouts/SubTitle"
+import { MdOutlineFileDownload, MdOutlineShowChart } from "react-icons/md"
+import Link from "next/link"
+import { AiFillEye, AiFillGithub } from "react-icons/ai"
+import { IntroPropsDT } from "@/lib/types"
+import useSWR from "swr"
+import Fetcher from "@/lib/fetcher"
+import FlipNumber from "@/layouts/FlipNumber"
+import { Avatar, AvatarFallback, AvatarImage } from "../ui/avatar"
 
 const Intro: React.FC<IntroPropsDT> = ({ totalPost, totalViews }) => {
   const { data } = useSWR(`/api/github`, Fetcher, {
     revalidateOnFocus: false,
-  });
-  const repos = data?.repos;
+  })
+  const repos = data?.repos
 
   return (
     <div className="flex flex-col gap-10">
@@ -34,7 +34,7 @@ const Intro: React.FC<IntroPropsDT> = ({ totalPost, totalViews }) => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.6 }}
           >
-            <SubTitle>I write code and have fun.</SubTitle>
+            <SubTitle>Software Engineer · Full-Stack</SubTitle>
           </motion.div>
         </div>
 
@@ -46,8 +46,8 @@ const Intro: React.FC<IntroPropsDT> = ({ totalPost, totalViews }) => {
           >
             <Avatar className="bg-[#2A2A2A] h-24 w-24 rounded-full">
               <AvatarImage
-                className="aspect-square object-cover object-top"
-                src="https://blog.yusufdev.com/images/yu.png"
+                className="aspect-square object-cover object-top grayscale"
+                src="/yusuf.jpg"
               />
               <AvatarFallback className="bg-transparent dark:bg-transparent text-white">
                 Img
@@ -82,7 +82,7 @@ const Intro: React.FC<IntroPropsDT> = ({ totalPost, totalViews }) => {
             </Link>
 
             <Link
-              href="/blog"
+              href="/projects"
               className="flex items-center gap-1 text-lightSecondary dark:text-darkSecondary hover:opacity-75 transition-opacity duration-150"
             >
               <div className="flex items-center gap-3">
@@ -94,14 +94,14 @@ const Intro: React.FC<IntroPropsDT> = ({ totalPost, totalViews }) => {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.4 }}
                 >
-                  <FlipNumber>{totalPost}</FlipNumber>
+                  <FlipNumber>{3}</FlipNumber>
                 </motion.span>
               </div>
-              <span>Total Blog</span>
+              <span>Projects</span>
             </Link>
 
             <Link
-              href="/blog"
+              href="/about"
               className="flex items-center gap-1 text-lightSecondary dark:text-darkSecondary hover:opacity-75 transition-opacity duration-150"
             >
               <div className="flex items-center gap-3">
@@ -116,7 +116,7 @@ const Intro: React.FC<IntroPropsDT> = ({ totalPost, totalViews }) => {
                   <FlipNumber>{totalViews}</FlipNumber>
                 </motion.span>
               </div>
-              <span>Total Blog Views</span>
+              <span>About me</span>
             </Link>
           </motion.div>
         </div>
@@ -129,9 +129,12 @@ const Intro: React.FC<IntroPropsDT> = ({ totalPost, totalViews }) => {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-lightPrimary dark:text-darkPrimary font-medium text-sm"
         >
-          Hi, I'm <span className="uppercase">Yusuf Abdi</span>, a software
-          engineer who loves building cool things with code. In addition to
-          coding, I also make Bloggs where I focus on technology.
+          Full-stack software engineer with 3+ years of experience building
+          scalable SaaS platforms, APIs, and data-driven systems. Experienced in
+          designing, developing, and deploying production-ready applications
+          with real-time processing and cloud infrastructure. Strong focus on
+          backend & frontend systems, automation, and end-to-end product
+          development.
         </motion.p>
       </div>
 
@@ -181,7 +184,7 @@ const Intro: React.FC<IntroPropsDT> = ({ totalPost, totalViews }) => {
         </motion.div>
       </div>
     </div>
-  );
-};
+  )
+}
 
-export default Intro;
+export default Intro

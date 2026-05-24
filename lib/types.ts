@@ -96,6 +96,8 @@ export type ProjectsDT = {
   coverImage: string
   images: string[]
   tags: string[]
+  detailedDescription: string
+  infrastructure: string
 }
 
 export type ProjectListPropsDT = {

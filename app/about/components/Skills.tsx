@@ -16,10 +16,10 @@ const Skills: React.FC = () => {
       </div>
 
       <div className="flex text-sm flex-1 text-lightPrimary dark:text-darkPrimary">
-        <ul className="grid grid-cols-3 gap-2 text-sm h-[12.5rem] overflow-y-auto scrollbar-hidden">
+        <ul className="grid grid-cols-3 gap-2 text-sm h-[12.5rem] overflow-y-auto custom-scrollbar">
           {skills.map((skill, index) => (
             <li
-              className="border dark:border-darkSecondary/50 whitespace-nowrap rounded-xl px-5 py-3 dark:bg-transparent text-center"
+              className="border dark:border-darkSecondary/50 rounded-xl py-3 dark:bg-transparent text-center"
               key={index}
             >
               {skill}

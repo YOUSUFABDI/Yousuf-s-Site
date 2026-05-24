@@ -9,23 +9,23 @@ export const links = [
     name: "Projects",
     to: "/projects",
   },
-  {
-    id: 3,
-    name: "Blog",
-    to: "/blog",
-  },
-];
+  // {
+  //   id: 3,
+  //   name: "Blog",
+  //   to: "/blog",
+  // },
+]
 
 export const themes = [
   { name: "Light", value: "light" },
   { name: "Dark", value: "dark" },
   { name: "Automatic", value: "automatic" },
-];
+]
 
 export const aboutMe = [
   {
     id: 1,
-    info: "Hello world, I'm Yusuf Abdi!",
+    info: "Hello world, I'm YUSUF ABDI!",
   },
   {
     id: 2,
@@ -33,13 +33,17 @@ export const aboutMe = [
   },
   {
     id: 3,
-    info: "My favorite part of programming is the problem-solving aspect. I love the feeling of finally figuring out a solution to a problem.",
+    info: "Now i'm Full-stack software engineer with 3+ years of experience building scalable SaaS platforms, APIs, and data-driven systems. Experienced in designing, developing, and deploying production-ready applications with real-time processing and cloud infrastructure. Strong focus on backend systems, automation, and end-to-end product development.",
   },
   {
     id: 4,
-    info: "When I'm not at my desk I am probably lifting weights, playing basketball, learning, or at a coffee shop :)",
+    info: "My favorite part of programming is the problem-solving aspect. I love the feeling of finally figuring out a solution to a problem.",
   },
-];
+  {
+    id: 5,
+    info: "When I'm not coding i'm probably lifting weights, learning :)",
+  },
+]
 
 export const skills = [
   "HTML",
@@ -47,8 +51,8 @@ export const skills = [
   "Tailwind",
   "Bootstrap",
   "JavaScript",
-  "Frappe framework",
   "TypeScript",
+  "AI integrations",
   "React",
   "React Native",
   "Redux",
@@ -62,6 +66,10 @@ export const skills = [
   "MySQL",
   "Python",
   "Flask",
+  "Frappe framework",
+  "Frappe (ERPNext)",
+  "WordPress",
+  "Payment integrations (Stripe, PayPal, Crypto)",
   "Git",
   "Github",
-];
+]

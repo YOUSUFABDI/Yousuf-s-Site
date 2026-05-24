@@ -33,9 +33,11 @@ export default function Page({ params }: ProjectPagePropsDT) {
       <ProjectHeader
         createdDT={project.createdDT}
         projectName={project.projectName}
-        describtion={project.description}
+        description={project.description}
         githubLink={project.githubLink}
         liveDemo={project.liveDemo}
+        detailedDescription={project.detailedDescription}
+        infrastructure={project.infrastructure}
       />
       <ProjectDemo images={project.images} />
       <ProjectTags tags={project.tags} />

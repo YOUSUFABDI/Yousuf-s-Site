@@ -1,68 +1,69 @@
 [
   {
-    "id": 4,
-    "projectName": "Ekeyboard",
-    "createdDT": 2023,
-    "description": "An ecommerce platform 🛒",
-    "coverImage": "/images/e-1.png",
-    "images": [
-      "/images/e-1.png",
-      "/images/e-5.png",
-      "/images/e-2.png",
-      "/images/e-3.png",
-      "/images/e-4.png"
-    ],
-    "tags": ["Web app", "Reactjs", "Redux", "Typescript", "Tailwindcss"],
-    "githubLink": "https://github.com/YOUSUFABDI/ekeyboard-frontend",
-    "liveDemo": "https://ekeyboard-frontend.vercel.app/"
-  },
-  {
-    "id": 3,
-    "projectName": "Note Taker",
-    "createdDT": 2023,
-    "description": "Cool Note Taker 😎",
-    "coverImage": "https://blog.yusufdev.com/images/notetaker.jpg",
-    "images": [
-      "https://blog.yusufdev.com/images/notetaker.jpg",
-      "https://blog.yusufdev.com/images/notetaker2.jpg",
-      "https://blog.yusufdev.com/images/notetaker3.jpg",
-      "https://blog.yusufdev.com/images/notetaker4.jpg",
-      "https://blog.yusufdev.com/images/notetaker5.jpg"
-    ],
-    "tags": ["Mobile app", "React native", "Firebase", "Typescript"],
-    "githubLink": "https://github.com/YOUSUFABDI/NoteTakerRN",
-    "liveDemo": "https://github.com/YOUSUFABDI/NoteTakerRN"
-  },
-  {
     "id": 1,
-    "projectName": "Som BD",
-    "createdDT": 2023,
-    "description": "Somali Blood donation is a system that makes it easy for people to donate blood online in a timely manner for both donors and recipients.",
-    "coverImage": "/images/sbd-1.png",
-    "images": [
-      "/images/sbd-1.png",
-      "/images/sbd-2.png",
-      "/images/sbd-3.png",
-      "/images/sbd-4.png"
+    "projectName": "Recapfy",
+    "createdDT": "2025 – Present",
+    "description": "Automated trading journal + AI report CTrader, MT4 & MT5",
+    "detailedDescription": "Built an automated trading journal SaaS that delivers real-time analytics and AI-generated performance reports. Designed and developed a real-time trade synchronization system integrating cTrader and custom MT4/MT5 bridges. Built an automated trading journal eliminating manual tracking, structuring trading data for analysis, developing AI-powered reports highlighting performance patterns, and implementing multi-account portfolio tracking with consolidated analytics dashboards.",
+    "infrastructure": [
+      "Deployed backend on AWS EC2 (Linux) with co-located MySQL database",
+      "Used AWS S3 for secure asset storage (profile images, media)",
+      "Run MT4/MT5 terminals on Windows EC2 instances for trade data extraction",
+      "Configured Nginx for reverse proxy and production routing"
     ],
-    "tags": ["Web app", "Php", "Mysql", "Javascript", "Bootsrap"],
-    "githubLink": "https://github.com/YOUSUFABDI/som-bd-system",
-    "liveDemo": "https://som-bd.yusufdev.com/som-bd-system/views/home.php"
+    "coverImage": "/images/recapfy-landing-page.png",
+    "images": [
+      "/images/recapfy-landing-page.png",
+      "/images/recapfy-connect.png",
+      "/images/recapfy-accounts.png",
+      "/images/recapfy-acc-detail.png"
+    ],
+    "tags": [
+      "NestJS",
+      "Prisma ORM",
+      "MySQL",
+      "TypeScript",
+      "Python",
+      "NextJS",
+      "React",
+      "Redux",
+      "MUI",
+      "Stripe"
+    ],
+    "githubLink": "https://github.com/YOUSUFABDI/Recapfy",
+    "liveDemo": "https://recapfy.com/"
   },
   {
     "id": 2,
-    "projectName": "Baargeelle",
-    "createdDT": 2023,
-    "description": "Baargelle uc is platform that pubg players in somalia can buy uc or pubg money using evc plus. i collaborate this project with another developer.",
-    "coverImage": "https://blog.yusufdev.com/images/bargelleImg.png",
-    "images": [
-      "https://blog.yusufdev.com/images/baargelleImgs/baargelleBdtablet-phoneMockupLg.png",
-      "https://blog.yusufdev.com/images/baargelleImgs/baargelleBdtabletMockupnSm.png",
-      "https://blog.yusufdev.com/images/baargelleImgs/baargelleBdtabletMockupnLg.png",
-      "https://blog.yusufdev.com/images/baargelleImgs/BaargelleBdphoneMockupLg.png"
+    "projectName": "Suuqyo",
+    "createdDT": "Oct 2024 – June 2025",
+    "description": "Suuqyo is an online marketplace that connects buyers with shop owners. It's designed to make it simple and seamless for you to find quality products or sell your own.",
+    "detailedDescription": "Built a multi-vendor e-commerce marketplace from scratch. Developed robust backend services, crisp frontend UI components, detailed relational database layouts, and automated deployment pipelines while providing product management systems, secure session authentication, functional seller dashboards, and multi-tier checkout architectures.",
+    "infrastructure": [
+      "Deployed on Linux VPS (VPSDime) with backend and MySQL on the same server",
+      "Configured production environment, process management, and server setup",
+      "Automated deployments using GitHub Actions (CI/CD)"
     ],
-    "tags": ["Web app", "Php", "Python", "Mysql", "Reactjs", "CSS"],
-    "githubLink": "https://github.com/YOUSUFABDI/Baargeele",
-    "liveDemo": "https://baargeele.vercel.app/"
+    "coverImage": "/images/suuqyo-products.png",
+    "images": [
+      "/images/suuqyo-shops.png",
+      "/images/suuqyo-products.png",
+      "/images/suuqyo-pro-detail.png",
+      "/images/suuqyo-checkout-1.png",
+      "/images/suuqyo-checkout-2.png"
+    ],
+    "tags": [
+      "NestJS",
+      "Prisma ORM",
+      "MySQL",
+      "TypeScript",
+      "NextJS",
+      "React",
+      "Redux",
+      "MUI",
+      "Docker"
+    ],
+    "githubLink": "https://github.com/YOUSUFABDI/suuqyo-frontend",
+    "liveDemo": "https://suuqyo.com/"
   }
 ]

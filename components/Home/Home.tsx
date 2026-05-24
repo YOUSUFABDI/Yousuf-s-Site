@@ -13,7 +13,7 @@ const Home: React.FC<HomePropsDT> = ({
   return (
     <div className="flex flex-col gap-[4.375rem] md:gap-20 my-14">
       <Intro totalPost={totalPost} totalViews={totalViews} />
-      <TopViewedPosts mostViewedPosts={mostViewedPosts} />
+      {/* <TopViewedPosts mostViewedPosts={mostViewedPosts} /> */}
     </div>
   )
 }

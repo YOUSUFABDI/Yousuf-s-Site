@@ -58,8 +58,10 @@ const Connect: React.FC = () => {
             <FiArrowUpRight />
           </a>
           <a
-            href="https://www.linkedin.com/in/yousuf-abdi-743194279/"
+            href="https://www.linkedin.com/in/yusuf-abdi-743194279"
             target="_blank"
+            rel="noreferrer"
+            referrerPolicy="no-referrer"
             className="flex items-center justify-between border dark:border-darkSecondary/50 w-full p-4 rounded-md hover:opacity-50 transition-opacity duration-[0.4s] ease-in-out"
           >
             <div className="flex items-center gap-3">

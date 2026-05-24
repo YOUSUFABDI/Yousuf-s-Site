@@ -10,7 +10,7 @@ const Footer: React.FC = () => {
         <span className="text-lightSecondary dark:text-darkSecondary">©</span>
         <SubTitle>YOUSUF {getCurrentYear()}</SubTitle>
       </div>
-      <div className="flex items-center justify-center gap-2 mt-1">
+      {/* <div className="flex items-center justify-center gap-2 mt-1">
         <Link
           href={"/privacy-policy"}
           className="text-sm group text-lightSecondary dark:text-darkSecondary relative hover:text-lightPrimary hover:dark:text-darkPrimary transition-colors duration-200 ease-in underline"
@@ -26,7 +26,7 @@ const Footer: React.FC = () => {
         >
           <span>Terms and conditions</span>
         </Link>
-      </div>
+      </div> */}
     </footer>
   )
 }

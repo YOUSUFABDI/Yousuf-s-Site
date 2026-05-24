@@ -10,9 +10,8 @@ import Providers from "@/components/Providers"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "YusufCabdi",
-  description:
-    "Salaan magacaygu waa yusuf waxaan ahay software engineer, sido kale waxaa sameyaa blogs laxiriira technologiyada.",
+  title: "YUSUF ABDI",
+  description: "Software engineer who loves Building • Shipping • Scaling.",
 }
 
 export default function RootLayout({

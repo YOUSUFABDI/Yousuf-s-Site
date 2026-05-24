@@ -5,6 +5,7 @@ import Fetcher from "@/lib/fetcher"
 import useSWR from "swr"
 import Article from "../blog/components/ui/Article"
 import Skeleton from "@/layouts/Skeleton"
+import { ProjectsDT } from "@/lib/types"
 
 export default function ProjectsPage() {
   const { data, isLoading } = useSWR(`/api/projects`, Fetcher, {
