@@ -29,7 +29,7 @@ const Links: React.FC = () => {
         <Link
           icon={<FaLinkedin />}
           iconName="LinkedIn"
-          href="https://www.linkedin.com/in/yousuf-abdi-743194279/"
+          href="https://linkedin.com/in/yusuf-abdi-743194279"
         />
       </div>
     </div>
