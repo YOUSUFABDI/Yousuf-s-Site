@@ -12,7 +12,7 @@ const WORK_HISTORY = [
     logoAlt: "recapfyLogo",
     year: "2025",
     description:
-      "Recapfy is a professional AI-powered trading journal and SaaS analytics platform. It is designed to help traders improve their performance through automated trade syncing and structured, data-driven insights.",
+      "Recapfy is an AI-powered trading journal and analytics platform designed to help traders analyze and improve their performance through structured, data-driven insights.",
     logoWidth: 50,
   },
   {
