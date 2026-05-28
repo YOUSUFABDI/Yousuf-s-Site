@@ -1,3 +1,5 @@
+"use client"
+
 import React from "react"
 import { FiArrowUpRight } from "react-icons/fi"
 import { motion } from "framer-motion"
@@ -17,6 +19,16 @@ const Intro: React.FC<IntroPropsDT> = ({ totalPost, totalViews }) => {
     revalidateOnFocus: false,
   })
   const repos = data?.repos
+
+  // const {
+  //   data: { projects } = { projects: [] }, // Sets a default if data is undefined
+  //   isLoading,
+  // } = useSWR(`/api/projects`, Fetcher, {
+  //   revalidateOnFocus: false,
+  // })
+
+  // // Now this won't crash; it will just be 0 until the data arrives
+  // const totalProjects = projects?.length || 0
 
   return (
     <div className="flex flex-col gap-10">
@@ -94,7 +106,7 @@ const Intro: React.FC<IntroPropsDT> = ({ totalPost, totalViews }) => {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.4 }}
                 >
-                  <FlipNumber>{3}</FlipNumber>
+                  <FlipNumber>{2}</FlipNumber>
                 </motion.span>
               </div>
               <span>Projects</span>
