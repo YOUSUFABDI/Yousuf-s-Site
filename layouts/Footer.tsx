@@ -8,7 +8,7 @@ const Footer: React.FC = () => {
     <footer className="flex flex-col items-center backdrop-blur-md w-full py-5 fixed bottom-0 left-0 right-0 bg-white/70 dark:bg-darkBg/70">
       <div className="flex items-center gap-1">
         <span className="text-lightSecondary dark:text-darkSecondary">©</span>
-        <SubTitle>YOUSUF {getCurrentYear()}</SubTitle>
+        <SubTitle>YUSUF {getCurrentYear()}</SubTitle>
       </div>
       {/* <div className="flex items-center justify-center gap-2 mt-1">
         <Link
