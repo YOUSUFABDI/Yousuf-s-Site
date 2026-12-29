@@ -141,12 +141,15 @@ const Intro: React.FC<IntroPropsDT> = ({ totalPost, totalViews }) => {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-lightPrimary dark:text-darkPrimary font-medium text-sm"
         >
-          Full-stack software engineer with 3+ years of experience building
-          scalable SaaS platforms, APIs, and data-driven systems. Experienced in
-          designing, developing, and deploying production-ready applications
-          with real-time processing and cloud infrastructure. Strong focus on
-          backend & frontend systems, automation, and end-to-end product
-          development.
+          Software engineer with 3+ years of professional software development
+          experience building APIs, database-driven applications, and production
+          systems. Experienced with Node.js, TypeScript, NestJS, Express,
+          Python, REST APIs, Prisma, MySQL, and PostgreSQL. Hands-on experience
+          deploying services on Linux and AWS, configuring Nginx, and automating
+          deployments with GitHub Actions. Has used Redis in the Frappe/ERPNext
+          queuing environment Interested in contributing to reliable fintech
+          systems and expanding professional experience with Go and distributed
+          systems.
         </motion.p>
       </div>
 

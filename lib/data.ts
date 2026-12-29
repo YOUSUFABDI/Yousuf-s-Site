@@ -33,7 +33,7 @@ export const aboutMe = [
   },
   {
     id: 3,
-    info: "Now i'm Full-stack software engineer with 3+ years of experience building scalable SaaS platforms, APIs, and data-driven systems. Experienced in designing, developing, and deploying production-ready applications with real-time processing and cloud infrastructure. Strong focus on backend systems, automation, and end-to-end product development.",
+    info: "Now i'm a software engineer with 3+ years of professional software development experience building APIs, database-driven applications, and production systems. Experienced with Node.js, TypeScript, NestJS, Express, Python, REST APIs, Prisma, MySQL, and PostgreSQL. Hands-on experience deploying services on Linux and AWS, configuring Nginx, and automating deployments with GitHub Actions. Has used Redis in the Frappe/ERPNext queuing environment Interested in contributing to reliable fintech systems and expanding professional experience with Go and distributed systems.",
   },
   {
     id: 4,

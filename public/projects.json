@@ -4,7 +4,7 @@
     "projectName": "Recapfy",
     "createdDT": "2025",
     "description": "Recapfy is an AI-powered trading journal and analytics platform designed to help traders analyze and improve their performance through structured, data-driven insights.",
-    "detailedDescription": "Built an automated trading journal SaaS that delivers real-time analytics and AI-generated performance reports. Designed and developed a real-time trade synchronization system integrating cTrader and custom MT4/MT5 bridges. Built an automated trading journal eliminating manual tracking, structuring trading data for analysis, developing AI-powered reports highlighting performance patterns, and implementing multi-account portfolio tracking with consolidated analytics dashboards.",
+    "detailedDescription": "Built an automated trading journal SaaS delivering real-time analytics and AI-generated performance reports. Completed end-to-end cTrader integration and developed a prototype MT4/MT5 integration. Built automated trade synchronisation, structured trading data for analysis, AI-powered performance reports, and multi-account analytics dashboards.",
     "infrastructure": [
       "Deployed backend on AWS EC2 (Linux) with co-located MySQL database",
       "Used AWS S3 for secure asset storage (profile images, media)",
@@ -65,5 +65,35 @@
     ],
     "githubLink": "https://github.com/YOUSUFABDI/suuqyo-frontend",
     "liveDemo": "https://suuqyo.com/"
+  },
+  {
+    "id": 3,
+    "projectName": "Hospital Management System (HMIS)",
+    "createdDT": "2023-Present",
+    "role": "Full-Stack Developer (Team Project @ Rasiin Technology)",
+    "description": "Enterprise Hospital Management Information System built collaboratively at Rasiin Technology to support clinical workflows, patient care, pharmacy, lab operations, and hospital finance.",
+    "detailedDescription": "Collaborated with a team of developers at Rasiin Technology to customize and extend Frappe/ERPNext modules across clinical, operational, and financial workflows—including OPD, IPD, Emergency/ER, ICU, NICU, OT, Maternity, Dialysis, Endoscopy, Lab, Imaging, Pharmacy, Glass Prescription, HR/Payroll, Procurement, Cashier, and Accounting. Contributed to Python backend logic, Jinja/HTML/CSS print formats and document templates, UI/dashboard customizations, and cross-module integrations.",
+    "infrastructure": [
+      "Team-maintained Linux production deployments running Frappe/ERPNext with MariaDB/PostgreSQL",
+      "Used Redis queuing in the Frappe/ERPNext environment and Nginx for reverse proxy routing",
+      "Collaborated via Git workflows on shared customizations, REST integrations, and print/report templates"
+    ],
+    "coverImage": "/images/hms-dashboard.png",
+    "images": ["/images/hms-dashboard.png"],
+    "tags": [
+      "Frappe",
+      "ERPNext",
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "Vue.js",
+      "Jinja",
+      "MariaDB",
+      "PostgreSQL",
+      "Redis",
+      "Nginx"
+    ],
+    "githubLink": "",
+    "liveDemo": ""
   }
 ]
